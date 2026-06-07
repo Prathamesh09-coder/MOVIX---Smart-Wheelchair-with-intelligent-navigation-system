@@ -1,4 +1,4 @@
-# NavAbility: Smart Navigation System
+# MOVIX: Smart Navigation System
 
 ## 🚀 Overview
 
